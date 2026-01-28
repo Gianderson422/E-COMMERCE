@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | StepZone</title>
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="public/css/style.css">
+</head>
+
+<body data-page="products">
+
+    <!-- HEADER (IGUAL AO INDEX) -->
+    <header class="header">
+        <div class="container header__content">
+            <a href="index.html" class="logo">Step<span>Zone</span></a>
+
+            <nav class="nav" data-nav>
+                <a href="index.html">Início</a>
+                <a href="products.html" class="is-active">Produtos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="cart.html" class="cart-link" aria-label="Abrir carrinho">
+                    🛒
+                    <span class="badge badge--cart is-hidden" data-cart-badge>0</span>
+                </a>
+
+                <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-nav-toggle>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="section section--products">
+        <div class="container">
+            <h1 class="section__title">Todos os produtos</h1>
+
+            <div class="products-filter">
+                <button class="filter-toggle">
+                    Categoria
+                    <span class="filter-arrow">▾</span>
+                </button>
+
+                <div class="filter-menu">
+                    <button data-category="all" class="is-active">Todos</button>
+                    <button data-category="tenis">Tênis</button>
+                    <button data-category="oculos">Óculos</button>
+                    <button data-category="relogio">Relógios</button>
+                </div>
+            </div>
+
+
+
+            <div class="products-grid"></div>
+        </div>
+    </main>
+
+
+
+
+    <footer id="contato" class="footer">
+        <div class="container footer__grid">
+            <div>
+                <a href="index.html" class="logo logo--footer">
+                    Step<span>Zone</span>
+                </a>
+
+                <p class="footer__text">
+                    Estilo, tecnologia e conforto para cada passo.
+                </p>
+
+                <p class="footer__text">
+                    contato@stepzone.com • (11) 99999-0000
+                </p>
+            </div>
+
+            <div>
+                <p class="footer__title">Siga a StepZone</p>
+                <a href="#">Instagram</a><br>
+                <a href="#">TikTok</a><br>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+
+        <div class="copy">
+            © 2026 StepZone. Todos os direitos reservados.
+        </div>
+    </footer>
+
+
+
+    <!-- SCRIPTS -->
+    <script src="public/js/catalog.js"></script>
+    <script src="public/js/cart.js"></script>
+    <script src="public/js/ui.js"></script>
+
+
+
+</body>
+
+</html>

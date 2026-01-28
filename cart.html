@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho | StepZone</title>
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="public/css/style.css">
+</head>
+
+<body data-page="cart">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header__content">
+            <a href="index.html" class="logo">Step<span>Zone</span></a>
+
+            <nav class="nav">
+                <a href="index.html">Início</a>
+                <a href="products.html">Produtos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="cart.html" class="cart-link is-active">🛒</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="section section--products">
+        <div class="container">
+            <h1 class="section__title">Seu carrinho</h1>
+
+            <!-- Itens do carrinho via JS -->
+            <div class="cart-items" data-cart-items></div>
+
+            <!-- Resumo -->
+            <div class="cart-summary">
+                <p>Total: <strong data-cart-total>R$ 0,00</strong></p>
+                <a href="checkout.html" class="product-card__button">
+                    Finalizar compra
+                </a>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contato" class="footer">
+        <div class="container footer__grid">
+            <div>
+                <a href="index.html" class="logo logo--footer">Step<span>Zone</span></a>
+                <p class="footer__text">Obrigado por comprar com a StepZone.</p>
+            </div>
+        </div>
+
+        <div class="copy">
+            © 2026 StepZone. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <script src="public/js/cart.js"></script>
+    <script src="public/js/ui.js"></script>
+
+</body>
+
+</html>

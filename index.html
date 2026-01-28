@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StepZone</title>
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="public/css/style.css">
+</head>
+
+<body data-page="home">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header__content">
+            <a href="index.html" class="logo">Step<span>Zone</span></a>
+
+            <nav class="nav" data-nav>
+                <a href="#hero" class="is-active">Início</a>
+                <a href="products.html">Produtos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="cart.html" class="cart-link" aria-label="Abrir carrinho">
+                    🛒
+                    <span class="badge badge--cart is-hidden" data-cart-badge></span>
+                </a>
+
+                <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-nav-toggle>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section id="hero" class="hero">
+            <div class="hero__bubbles"></div>
+
+            <div class="container hero__content">
+                <span class="hero__tag">Coleção Neon</span>
+                <h1 class="hero__title">Estilo em cada passo</h1>
+                <p class="hero__subtitle">
+                    Descubra os melhores tênis, óculos e relógios para
+                    expressar sua personalidade única.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- DESTAQUES -->
+        <section class="section">
+            <div class="container">
+                <div class="section__header">
+                    <div>
+                        <h2 class="section__title">Destaques da semana</h2>
+                        <p class="section__subtitle">Os produtos mais procurados do momento</p>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="featured-products"></div>
+            </div>
+        </section>
+
+
+
+
+        <div class="container">
+            <div class="product-carousel"></div>
+        </div>
+        </section>
+
+        <!-- CATEGORIAS -->
+        <section class="section section--categories">
+            <div class="container">
+                <h2 class="section__title">Nossas Categorias</h2>
+                <p class="section__subtitle">Encontre o acessório ideal para cada momento.</p>
+
+                <div class="categories-grid">
+                    <a href="products.html?category=tenis" class="category-card">
+                        Tênis
+                    </a>
+
+                    <a href="products.html?category=oculos" class="category-card">
+                        Óculos
+                    </a>
+
+                    <a href="products.html?category=relogio" class="category-card">
+                        Relógios
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PRODUTOS -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">Produtos em destaque</h2>
+                <p class="section__subtitle">
+                    Confira todos os produtos da StepZone
+                </p>
+
+                <div class="carousel-wrapper">
+                    <button class="carousel-btn prev" data-carousel-prev>‹</button>
+
+                    <div class="products-carousel" id="products-carousel"></div>
+
+                    <button class="carousel-btn next" data-carousel-next>›</button>
+                </div>
+            </div>
+        </section>
+
+        </div>
+        </section>
+
+
+        <!-- CTA -->
+        <section class="section section--cta">
+            <div class="container cta">
+                <div class="cta__text">
+                    <h2>Assine a StepZone</h2>
+                    <p>
+                        Receba ofertas exclusivas e frete grátis
+                        nas compras acima de R$ 299.
+                    </p>
+                </div>
+
+                <form class="cta__form">
+                    <input type="email" placeholder="Digite seu e-mail" required>
+                    <button type="submit">Quero participar</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contato" class="footer">
+        <div class="container footer__grid">
+            <div>
+                <a href="index.html" class="logo logo--footer">
+                    Step<span>Zone</span>
+                </a>
+
+                <p class="footer__text">
+                    Estilo, tecnologia e conforto para cada passo.
+                </p>
+
+                <p class="footer__text">
+                    contato@stepzone.com • (11) 99999-0000
+                </p>
+            </div>
+
+            <div>
+                <p class="footer__title">Siga a StepZone</p>
+                <a href="#">Instagram</a><br>
+                <a href="#">TikTok</a><br>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+
+        <div class="copy">
+            © 2026 StepZone. Todos os direitos reservados.
+        </div>
+    </footer>
+
+
+    <!-- SCRIPTS -->
+    <script src="public/js/catalog.js"></script>
+    <script src="public/js/cart.js"></script>
+    <script src="public/js/ui.js"></script>
+
+
+</body>
+
+</html>
